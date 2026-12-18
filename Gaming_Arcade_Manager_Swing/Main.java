@@ -1,7 +1,5 @@
-import java.util.Scanner;
-
 public class Main {
-    private static final Scanner input = new Scanner(System.in);
+    private static final java.util.Scanner SCANNER = new java.util.Scanner(System.in);
 
     public static void main(String[] args) {
         // One source of truth: all registered players are stored in this linked list.
@@ -162,7 +160,7 @@ public class Main {
             DataStore.save(playerList, waitingQueue, matchHistory, matchManager, teams, null);
         } while (choice != 0);
 
-        input.close();
+        SCANNER.close();
     }
 
     private static void displayMenu() {
@@ -192,7 +190,7 @@ public class Main {
     private static int readInt(String prompt) {
         while (true) {
             System.out.print(prompt);
-            String line = input.nextLine().trim();
+            String line = SCANNER.nextLine().trim();
             try {
                 return Integer.parseInt(line);
             } catch (NumberFormatException e) {
@@ -212,7 +210,7 @@ public class Main {
     private static String readText(String prompt) {
         while (true) {
             System.out.print(prompt);
-            String value = input.nextLine().trim();
+            String value = SCANNER.nextLine().trim();
             if (!value.isEmpty()) return value;
             System.out.println("This field cannot be empty.");
         }
