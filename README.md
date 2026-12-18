@@ -2,6 +2,11 @@
 
 A Java-based Gaming Arcade Management System built using **Object-Oriented Programming, Data Structures, Algorithms, and Java Swing**. It provides both GUI and console interfaces to manage players, queues, teams, matches, scores, and leaderboards.
 
+<img width="483" height="217" alt="image" src="https://github.com/user-attachments/assets/01f65a50-5662-46e6-a984-3e84f9696630" />
+
+<img width="617" height="299" alt="image" src="https://github.com/user-attachments/assets/860d6a91-26c0-4623-b558-6f31d8d28624" />
+
+
 ## ✨ Features
 
 - **Player Management:** Add, view, update, and delete players.
